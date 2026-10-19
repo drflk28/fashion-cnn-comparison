@@ -1,0 +1,7 @@
+model,epochs,learning_rate,augmentation,test_accuracy_pct,final_train_loss,kaggle_runtime_h
+AlexNet,8,1e-3,no,97.32,0.1336,1.5
+VGG16,15,1e-4,yes,98.90,0.0482,4.1
+VGG19,15,1e-4,no,98.93,0.0190,2.9
+ResNet-18-style,15,1e-4,no,98.90,0.0239,2.6
+"VGG16, lr 1e-3 (failed)",10,1e-3,no,47.75,1.2066,2.0
+"VGG19, lr 1e-3 (failed)",10,1e-3,no,47.75,1.2068,1.9
